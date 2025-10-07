@@ -1,12 +1,11 @@
 @font-face {
-  src: url(./app/fonts/Coolvetica\ Rg.otf);
+  src: url(assets/fonts/Coolvetica Rg.otf);
   font-family: Coolvetica;
 }
 @font-face {
   font-family:Creato Display;
-  src: url(./app/fonts/CreatoDisplay-Medium.otf);
+  src: url(assets/fonts/CreatoDisplay-Medium.otf);
 }
-
 h1, h2, h3, h4, h5, h6, .navbar-brand, .hero-title,a {
     font-family: 'Coolvetica', sans-serif;
   }
